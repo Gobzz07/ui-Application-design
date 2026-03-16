@@ -1,0 +1,86 @@
+{
+  "users": [
+    {
+      "name": "gopika",
+      "email": "gopika@gmail.com",
+      "password": "gop123",
+      "role": "admin",
+      "id": 1
+    },
+    {
+      "name": "dania",
+      "email": "dania@gmail.com",
+      "password": "dania123",
+      "role": "student",
+      "id": 2
+    },
+    {
+      "name": "jisha",
+      "email": "jisha@gmail.com",
+      "password": "jisha123",
+      "role": "student",
+      "id": 3
+    },
+    {
+      "name": "janu",
+      "email": "janu@gmail.com",
+      "password": "janu123",
+      "role": "student",
+      "id": 4
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "title": "Advanced JavaScript",
+      "duration": "8 Weeks"
+    },
+    {
+      "title": "HTML",
+      "duration": "3 Weeks",
+      "id": 2
+    },
+    {
+      "title": "Python",
+      "duration": "5 Weeks",
+      "id": 3
+    },
+    {
+      "title": "C Programming",
+      "duration": "6 Weeks",
+      "id": 4
+    },
+    {
+      "title": "Java Script",
+      "duration": "7 Weeks",
+      "id": 5
+    }
+  ],
+  "enrollments": [
+    {
+      "userid": 2,
+      "courseid": 2,
+      "id": 1
+    },
+    {
+      "userid": 2,
+      "courseid": 3,
+      "id": 2
+    },
+    {
+      "userid": 2,
+      "courseid": 1,
+      "id": 3
+    },
+    {
+      "userid": 3,
+      "courseid": 3,
+      "id": 4
+    },
+    {
+      "userid": 3,
+      "courseid": 2,
+      "id": 5
+    }
+  ]
+}
